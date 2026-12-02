@@ -1,3 +1,11 @@
+- repo: gnuguix
+  srcname: ghq
+  binname: ghq
+  visiblename: ghq
+  version: 1.7.1
+  origversion: null
+  status: outdated
+  summary: Manage remote repository clones
 - repo: alpine_edge
   subrepo: community
   srcname: ghq
@@ -131,14 +139,6 @@
     - BSD
   categories:
     - app-misc
-- repo: gnuguix
-  srcname: ghq
-  binname: ghq
-  visiblename: ghq
-  version: 1.7.1
-  origversion: null
-  status: outdated
-  summary: Manage remote repository clones
 - repo: homebrew
   srcname: ghq
   visiblename: ghq
@@ -396,17 +396,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: ghq
-  binname: ghq
-  visiblename: ghq
-  version: 1.11.2
-  origversion: 1.11.2-1
-  status: outdated
-  summary: Remote repository management made easy
-  licenses:
-    - MIT
 - repo: scoop
   subrepo: main
   binname: ghq
