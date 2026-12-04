@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 1 | 10 | 14 | 0 | 0 | 0 |
-| last60d | 2026-10-03 | 1 | 24 | 14 | 1 | 1 | 30 |
-| 90d | 2026-09-03 | 4 | 34 | 14 | 2 | 1 | 46 |
-| last180d | 2026-06-05 | 4 | 53 | 14 | 4 | 4 | 66 |
-| 360d | 2025-12-07 | 12 | 108 | 15 | 13 | 5 | 165 |
-| last720d | 2024-12-12 | 13 | 117 | 16 | 16 | 7 | 303 |
+| 30d | 2026-11-04 | 0 | 0 | 8 | 0 | 0 | 0 |
+| last60d | 2026-10-05 | 1 | 23 | 14 | 1 | 1 | 0 |
+| 90d | 2026-09-05 | 4 | 33 | 14 | 2 | 1 | 0 |
+| last180d | 2026-06-07 | 4 | 53 | 14 | 4 | 4 | 0 |
+| 360d | 2025-12-09 | 12 | 108 | 15 | 13 | 5 | 0 |
+| last720d | 2024-12-14 | 13 | 117 | 16 | 16 | 7 | 303 |
 
 ## Release assets
 
@@ -76,19 +76,6 @@ Lowest-scoring checks:
 | [ghq_windows_arm64.zip](https://github.com/x-motemen/ghq/releases/download/v1.12.0/ghq_windows_arm64.zip) | 4.0 MiB | `native/win/arm64` |
 | [SHASUMS](https://github.com/x-motemen/ghq/releases/download/v1.12.0/SHASUMS) | 378 B | `other` |
 
-## Distribution status
-
-Reported by **34** distros on [repology.org](https://repology.org/project/ghq). **8** are ✅ on the latest upstream release, **18** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `1.11.2` | ⚠️ outdated |
-| Homebrew | `1.12.0` | ✅ latest |
-| Nix unstable | `1.12.0` | ✅ latest |
-| Void | `1.10.1` | ⚠️ outdated |
-| Alpine edge | `1.10.1` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.12.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for ghq lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ghq` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -98,4 +85,4 @@ Install metadata for ghq lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:06:54Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:59:07Z._
