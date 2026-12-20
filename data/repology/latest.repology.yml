@@ -1,3 +1,43 @@
+- repo: termux
+  srcname: ghq
+  binname: ghq
+  visiblename: ghq
+  version: 1.12.0
+  origversion: null
+  status: newest
+  summary: Manage remote repository clones, like go get does
+  maintainers:
+    - gouranga.das.khulna@gmail.com
+- repo: gentoo_ovl_guru
+  srcname: app-misc/ghq
+  visiblename: app-misc/ghq
+  version: 1.11.2
+  origversion: null
+  status: legacy
+  summary: Remote repository management made easy
+  maintainers:
+    - guru@gentoo.org
+  licenses:
+    - MIT
+    - BSD-2
+    - BSD
+  categories:
+    - app-misc
+- repo: homebrew
+  srcname: ghq
+  visiblename: ghq
+  version: 1.12.0
+  origversion: null
+  status: newest
+  summary: Remote repository management made easy
+- repo: gnuguix
+  srcname: ghq
+  binname: ghq
+  visiblename: ghq
+  version: 1.7.1
+  origversion: null
+  status: outdated
+  summary: Manage remote repository clones
 - repo: alpine_3_25
   subrepo: community
   srcname: ghq
@@ -181,36 +221,6 @@
     - BSD
   categories:
     - app-misc
-- repo: gentoo_ovl_guru
-  srcname: app-misc/ghq
-  visiblename: app-misc/ghq
-  version: 1.11.2
-  origversion: null
-  status: legacy
-  summary: Remote repository management made easy
-  maintainers:
-    - guru@gentoo.org
-  licenses:
-    - MIT
-    - BSD-2
-    - BSD
-  categories:
-    - app-misc
-- repo: gnuguix
-  srcname: ghq
-  binname: ghq
-  visiblename: ghq
-  version: 1.7.1
-  origversion: null
-  status: outdated
-  summary: Manage remote repository clones
-- repo: homebrew
-  srcname: ghq
-  visiblename: ghq
-  version: 1.12.0
-  origversion: null
-  status: newest
-  summary: Remote repository management made easy
 - repo: homebrew
   srcname: ghq
   visiblename: ghq
@@ -231,17 +241,6 @@
     - MIT
   categories:
     - app-misc
-- repo: nix_stable_26_05
-  srcname: ghq
-  visiblename: ghq
-  version: 1.9.4
-  origversion: null
-  status: outdated
-  summary: Remote repository management made easy
-  maintainers:
-    - yann.hodique@gmail.com
-  licenses:
-    - MIT
 - repo: liguros_stable
   srcname: app-misc/ghq
   visiblename: app-misc/ghq
@@ -330,9 +329,9 @@
   srcname: sysutils/ghq
   binname: ghq
   visiblename: ghq
-  version: 1.11.2
+  version: 1.12.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Remote repository management made easy
   maintainers:
     - judaew@macports
@@ -418,6 +417,17 @@
     - yann.hodique@gmail.com
   licenses:
     - MIT
+- repo: nix_stable_26_05
+  srcname: ghq
+  visiblename: ghq
+  version: 1.9.4
+  origversion: null
+  status: outdated
+  summary: Remote repository management made easy
+  maintainers:
+    - yann.hodique@gmail.com
+  licenses:
+    - MIT
 - repo: nix_stable_26_11
   srcname: ghq
   visiblename: ghq
@@ -452,7 +462,7 @@
     - ghq-fish-completion
   visiblename: ghq
   version: 1.12.0
-  origversion: 1.12.0-1.1
+  origversion: 1.12.0-1.2
   status: newest
   summary: Remote repository management made easy
   licenses:
@@ -468,16 +478,6 @@
   status: newest
   licenses:
     - MIT
-- repo: termux
-  srcname: ghq
-  binname: ghq
-  visiblename: ghq
-  version: 1.12.0
-  origversion: null
-  status: newest
-  summary: Manage remote repository clones, like go get does
-  maintainers:
-    - gouranga.das.khulna@gmail.com
 - repo: void_x86_64
   subrepo: x86_64
   srcname: ghq
