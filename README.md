@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,871 · **Forks**: 215 · **Open issues**: 140 · **Contributors**: 90
+- **Stars**: 3,874 · **Forks**: 215 · **Open issues**: 140 · **Contributors**: 90
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 5 | 0 | 0 | 0 |
-| last60d | 2026-10-29 | 1 | 11 | 18 | 0 | 0 | 5 |
-| 90d | 2026-09-29 | 4 | 25 | 18 | 1 | 1 | 30 |
-| last180d | 2026-07-01 | 4 | 47 | 18 | 3 | 2 | 61 |
-| 360d | 2026-01-02 | 12 | 107 | 19 | 12 | 5 | 163 |
-| last720d | 2025-01-07 | 13 | 116 | 20 | 16 | 7 | 302 |
+| 30d | 2026-11-29 | 0 | 0 | 4 | 0 | 0 | 0 |
+| last60d | 2026-10-30 | 1 | 10 | 18 | 0 | 0 | 5 |
+| 90d | 2026-09-30 | 1 | 25 | 18 | 1 | 1 | 30 |
+| last180d | 2026-07-02 | 4 | 47 | 18 | 3 | 2 | 61 |
+| 360d | 2026-01-03 | 12 | 107 | 19 | 12 | 5 | 163 |
+| last720d | 2025-01-08 | 13 | 116 | 20 | 16 | 7 | 302 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for ghq lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:20:57Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:10:26Z._
