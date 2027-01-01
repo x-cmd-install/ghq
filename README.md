@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 4 | 0 | 0 | 0 |
-| last60d | 2026-11-01 | 1 | 10 | 18 | 0 | 0 | 5 |
-| 90d | 2026-10-02 | 1 | 24 | 18 | 1 | 1 | 30 |
-| last180d | 2026-07-04 | 4 | 47 | 18 | 3 | 2 | 61 |
-| 360d | 2026-01-05 | 12 | 107 | 19 | 12 | 5 | 163 |
-| last720d | 2025-01-10 | 13 | 116 | 20 | 16 | 7 | 302 |
+| 30d | 2026-12-02 | 0 | 0 | 4 | 0 | 0 | 0 |
+| last60d | 2026-11-02 | 1 | 10 | 18 | 0 | 0 | 5 |
+| 90d | 2026-10-03 | 1 | 24 | 18 | 1 | 1 | 30 |
+| last180d | 2026-07-05 | 4 | 46 | 18 | 3 | 2 | 61 |
+| 360d | 2026-01-06 | 12 | 107 | 19 | 12 | 5 | 163 |
+| last720d | 2025-01-11 | 13 | 116 | 20 | 16 | 7 | 302 |
 
 ## Release assets
 
@@ -98,4 +98,4 @@ Install metadata for ghq lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:16:03Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:48:09Z._
