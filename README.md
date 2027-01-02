@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,875 · **Forks**: 215 · **Open issues**: 140 · **Contributors**: 90
+- **Stars**: 3,876 · **Forks**: 215 · **Open issues**: 140 · **Contributors**: 90
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 4 | 0 | 0 | 0 |
-| last60d | 2026-11-02 | 1 | 10 | 18 | 0 | 0 | 5 |
-| 90d | 2026-10-03 | 1 | 24 | 18 | 1 | 1 | 30 |
-| last180d | 2026-07-05 | 4 | 46 | 18 | 3 | 2 | 61 |
-| 360d | 2026-01-06 | 12 | 107 | 19 | 12 | 5 | 163 |
-| last720d | 2025-01-11 | 13 | 116 | 20 | 16 | 7 | 302 |
+| 30d | 2026-12-03 | 0 | 0 | 4 | 0 | 0 | 0 |
+| last60d | 2026-11-03 | 1 | 1 | 17 | 0 | 0 | 5 |
+| 90d | 2026-10-04 | 1 | 24 | 18 | 1 | 1 | 30 |
+| last180d | 2026-07-06 | 4 | 46 | 18 | 3 | 2 | 61 |
+| 360d | 2026-01-07 | 12 | 107 | 19 | 12 | 5 | 163 |
+| last720d | 2025-01-12 | 13 | 116 | 20 | 16 | 7 | 302 |
 
 ## Release assets
 
@@ -76,19 +76,6 @@ Lowest-scoring checks:
 | [ghq_windows_arm64.zip](https://github.com/x-motemen/ghq/releases/download/v1.12.0/ghq_windows_arm64.zip) | 4.0 MiB | `native/win/arm64` |
 | [SHASUMS](https://github.com/x-motemen/ghq/releases/download/v1.12.0/SHASUMS) | 378 B | `other` |
 
-## Distribution status
-
-Reported by **40** distros on [repology.org](https://repology.org/project/ghq). **10** are ✅ on the latest upstream release, **22** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `1.11.2` | ⚠️ outdated |
-| Homebrew | `1.12.0` | ✅ latest |
-| Nix unstable | `1.12.0` | ✅ latest |
-| Void | `1.10.1` | ⚠️ outdated |
-| Alpine edge | `1.10.1` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.12.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for ghq lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ghq` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -98,4 +85,4 @@ Install metadata for ghq lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:48:09Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:04:53Z._
